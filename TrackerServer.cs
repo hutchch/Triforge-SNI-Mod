@@ -6,7 +6,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
 
-namespace HutchTrackerConnector;
+namespace SNITracker;
 
 /// <summary>How the trackers reach the game now.</summary>
 internal enum LinkState { Off, Starting, Listening, ThroughSni, PortTaken }

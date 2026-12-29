@@ -1,7 +1,7 @@
 using System.Text.Json;
 using Triforge.Api;
 
-namespace HutchTrackerConnector;
+namespace SNITracker;
 
 /// <summary>What of the seed and of the run a tracker is told, ready to be put in the picture it reads.</summary>
 internal sealed class SeedNotes

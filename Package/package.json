@@ -3,5 +3,7 @@
     "randomizer",
     "tracker"
   ],
-  "changes": "1.0.0: first version."
+  "changes": "1.0.0: first version.",
+  "license": "MIT",
+  "website": "https://github.com/hutchch/Triforge-SNI-Mod"
 }

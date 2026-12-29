@@ -8,14 +8,14 @@
     <Nullable>disable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <TriforgeDir Condition="'$(TriforgeDir)' == ''">$(MSBuildProjectDirectory)\..\game\Triforge\</TriforgeDir>
-    <OutputPath>$(MSBuildProjectDirectory)\out\HutchTrackerConnector\</OutputPath>
+    <OutputPath>$(MSBuildProjectDirectory)\out\SNITrackerConnector\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
     <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
     <NoStdLib>true</NoStdLib>
     <NoWarn>$(NoWarn);CA1416</NoWarn>
-    <PathMap>$(MSBuildProjectDirectory)\=/_/HutchTrackerConnector/</PathMap>
+    <PathMap>$(MSBuildProjectDirectory)\=/_/SNITrackerConnector/</PathMap>
     <Deterministic>true</Deterministic>
     <EnableSourceLink>false</EnableSourceLink>
     <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>

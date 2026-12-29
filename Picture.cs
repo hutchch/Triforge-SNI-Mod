@@ -1,7 +1,7 @@
 using System.Buffers.Binary;
 using System.Text;
 
-namespace HutchTrackerConnector;
+namespace SNITracker;
 
 /// <summary>
 /// What the trackers read: a copy of the game's memory taken after each frame, with what the randomizer's cartridges

@@ -1,15 +1,15 @@
 using Triforge.Api;
 
-namespace HutchTrackerConnector;
+namespace SNITracker;
 
 /// <summary>
 /// Lets ALTTPR trackers follow the game by themselves: Hutch's ALTTPR Tracker, and any other that reads a console
 /// through SNI or QUsb2Snes. It only reads the game, and only this computer can connect.
 /// </summary>
-public sealed class HutchTrackerConnectorMod : Mod
+public sealed class SNITrackerConnectorMod : Mod
 {
-    public override string Id => "HutchTrackerConnector";
-    public override string Name => "Hutch Tracker Connector";
+    public override string Id => "SNITracker";
+    public override string Name => "SNI Tracker Connector";
     public override Version Version => new(1, 0, 0);
     public override string Author => "Kuba & Hutch755";
     public override string Description =>
@@ -34,7 +34,7 @@ public sealed class HutchTrackerConnectorMod : Mod
         Game.Events.Game.FileStarted.Subscribe(_ => ReadAgain());
         Game.Events.Game.Reset.Subscribe(_ => ReadAgain());
         Game.Events.Game.StateLoaded.Subscribe(_ => ReadAgain());
-        context.AddMenu("Tracker", () => new ModMenu("Hutch Tracker Connector")
+        context.AddMenu("Tracker", () => new ModMenu("SNI Tracker Connector")
             .Header("Trackers")
             .Text(() => Status)
             .Toggle("Let trackers connect", () => On, v => { On = v; Switch(); }, "Trackers on this computer can read the game. Nothing is sent anywhere else."));

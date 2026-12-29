@@ -1,4 +1,4 @@
-namespace HutchTrackerConnector;
+namespace SNITracker;
 
 /// <summary>A bit of the game file that says a place was emptied.</summary>
 internal readonly record struct Flag(int Offset, byte Mask);

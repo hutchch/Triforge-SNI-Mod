@@ -1,0 +1,12 @@
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrackerConnector.GeneratedMSBuildEditorConfig.editorconfig
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrackerConnector.AssemblyInfoInputs.cache
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrackerConnector.AssemblyInfo.cs
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrackerConnector.csproj.CoreCompileInputs.cache
+/Users/chutchings/Documents/Games/HutchTrackerConnector/out/SNITrackerConnector/SNITrackerConnector.dll
+/Users/chutchings/Documents/Games/HutchTrackerConnector/out/SNITrackerConnector/SNITrackerConnector.pdb
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrackerConnector.csproj.AssemblyReference.cache
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrackerConnector.dll
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/refint/SNITrackerConnector.dll
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrackerConnector.pdb
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/ref/SNITrackerConnector.dll
+/Users/chutchings/Documents/Games/HutchTrackerConnector/obj/Release/SNITrack.A23284DB.Up2Date

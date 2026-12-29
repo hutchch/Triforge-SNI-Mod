@@ -1,4 +1,4 @@
-# Hutch Tracker Connector
+# SNI Tracker Connector
 
 Autotracking for [Hutch's ALTTPR Tracker](https://github.com/hutchch/ALTTPR-Tracker) in Triforge. Your items, dungeons
 and map fill in as you play.
@@ -25,6 +25,6 @@ Set the tracker's options (dungeon items, pottery, enemy drops) to match your se
 - The prizes can take up to ten seconds to appear after you start a file.
 - It only reads the game. It never changes it.
 - Only programs on this computer can connect, and nothing is sent anywhere else.
-- To turn it off: Options, Mods, Hutch Tracker Connector, Tracker.
+- To turn it off: Options, Mods, SNI Tracker Connector, Tracker.
 - If another program already uses the trackers' port (23074), the mod's page says so.
 - It holds no game file.
