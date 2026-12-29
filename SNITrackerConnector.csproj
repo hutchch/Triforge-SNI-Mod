@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Built against an unpacked Triforge: dotnet build -c Release -p:TriforgeDir=FOLDER\
+    The game brings its own .NET, whose libraries are used as the reference.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TriforgeDir Condition="'$(TriforgeDir)' == ''">$(MSBuildProjectDirectory)\..\game\Triforge\</TriforgeDir>
+    <OutputPath>$(MSBuildProjectDirectory)\out\HutchTrackerConnector\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+    <PathMap>$(MSBuildProjectDirectory)\=/_/HutchTrackerConnector/</PathMap>
+    <Deterministic>true</Deterministic>
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="out\**;obj\**" />
+    <Reference Include="$(TriforgeDir)System*.dll;$(TriforgeDir)Microsoft.Win32.Primitives.dll;$(TriforgeDir)netstandard.dll;$(TriforgeDir)mscorlib.dll" Exclude="$(TriforgeDir)System.Private*.dll" Private="false" />
+    <Reference Include="$(TriforgeDir)System.Private.CoreLib.dll;$(TriforgeDir)System.Private.Uri.dll" Private="false" />
+    <Reference Include="$(TriforgeDir)Triforge.Api.dll;$(TriforgeDir)Triforge.Presentation.dll" Private="false" />
+    <Using Include="Triforge.Api.Game" Alias="Game" />
+  </ItemGroup>
+</Project>
